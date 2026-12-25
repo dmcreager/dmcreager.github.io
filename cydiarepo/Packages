@@ -1,0 +1,42 @@
+Package: org.junespark.bookorbit6
+Version: 1.0.2
+Architecture: iphoneos-arm
+Maintainer: JuneSpark
+Filename: debs/org.junespark.bookorbit6_1.0.2_iphoneos-arm.deb
+Size: 278568
+MD5sum: 43037262d98e3efdc8e2f5e32b0bc7d9
+SHA1: 11d59edd6a3cfa2d3be85001a58a3a2729d72f3b
+SHA256: 60d205a7c119c3f724c2d932e5eac675ccc1b2e7cf57f8e44e085c1475f1bb88
+Section: Applications
+Description: BookOrbit client for iOS 6 (with About page)
+Author: JuneSpark
+Name: SkeuOrbit
+
+Package: org.junespark.koitoscrobbler6
+Version: 1.0.3
+Architecture: iphoneos-arm
+Maintainer: JuneSpark
+Filename: debs/org.junespark.koitoscrobbler6_1.0.3_iphoneos-arm.deb
+Size: 252632
+MD5sum: f104a9fc232c753404b02cd9b1cd2275
+SHA1: 1e01449fa602158cecde6d7198c177c9520afa3f
+SHA256: c15be0071bf37d3caa9e601cf47e488e10466b628ec42660b2218a6716e15a7e
+Section: Applications
+Description: Koito scrobbler for stock iOS 6 Music.app (with icon & About page)
+Author: JuneSpark
+Name: KoitoScrob
+
+Package: rousseaddict.jellyold
+Version: 1.0.2
+Architecture: iphoneos-arm
+Maintainer: JuneSpark
+Filename: debs/rousseaddict.jellyold_1.0.2_iphoneos-arm.deb
+Size: 73223110
+MD5sum: 213f78edd7b96a03d3714b3ac450e499
+SHA1: 8e81e8c7eef4f40eca9ee8c079771554ab41c79f
+SHA256: 21b46b117acc06775b79c96cec5629502a80947d5848f4324752cdb72b4a51da
+Section: Applications
+Description: Jellyfin & Navidrome client for iOS 6 with playlist shuffle
+Author: JuneSpark
+Name: JellyOld
+
